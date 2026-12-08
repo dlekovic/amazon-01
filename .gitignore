@@ -1,0 +1,16 @@
+# Ignore volatile Obsidian UI state (prevents constant merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.obsidian/cache
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep all installed plugins, themes, and hotkeys tracked!
+!.obsidian/plugins/
+!.obsidian/themes/
+!.obsidian/snippets/
